@@ -1,0 +1,6 @@
+{
+    "surum":  "1.7.0",
+    "notlar":  "• Tüm listeler (Anasayfa, Rapor, Geri Alma Geçmişi, Yedek geçmişi, tanım sayfaları) renklendirildi: renkli başlık, çizgili satırlar, üzerine gelince ve seçilince vurgu.\n• Operatör adları renkli rozet olarak gösterilir.\n• Anasayfa\u0027daki içerideki araçlar listesine \u0027Bekleme\u0027 sütunu eklendi: 1 saate kadar yeşil, 1-3 saat sarı, 3 saat üzeri kırmızı.\n• Bildirim kartı açıkken arka plana tıklamak artık kartı kapatır; arkadaki düğme çalışmaz.",
+    "adres":  "https://github.com/samet4153/KantarYazilimiWPF-Guncelleme/releases/download/v1.7.0/Kantar-Kurulum-1.7.0.exe",
+    "sha256":  "9E1184AF038C5B759A13051B895038F7CFCB4B793888353D2134213B9A6EF681"
+}
